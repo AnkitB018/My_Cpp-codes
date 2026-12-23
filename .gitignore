@@ -5,3 +5,5 @@ Threading/
 *.exe
 .DS_STORE
 *.out
+learncpp/
+algozen/
